@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<rect width="1200" height="300" fill="#0A1428"/>
+<g font-family="Verdana, sans-serif" font-size="22" fill="#FFFFFF" text-anchor="middle">
+<rect x="30" y="100" width="230" height="100" rx="14" fill="#12244A" stroke="#36E6B4"/>
+<text x="145" y="142">scope.csv</text><text x="145" y="172" font-size="17" fill="#C9D4E8">promised per month</text>
+<rect x="330" y="100" width="230" height="100" rx="14" fill="#12244A" stroke="#36E6B4"/>
+<text x="445" y="142">work.csv</text><text x="445" y="172" font-size="17" fill="#C9D4E8">actually delivered</text>
+<rect x="630" y="100" width="230" height="100" rx="14" fill="#12244A" stroke="#FFC247"/>
+<text x="745" y="142">Audit engine</text><text x="745" y="172" font-size="17" fill="#C9D4E8">creep + revisions</text>
+<rect x="930" y="100" width="240" height="100" rx="14" fill="#12244A" stroke="#FFC247"/>
+<text x="1050" y="142">Verdict + draft</text><text x="1050" y="172" font-size="17" fill="#C9D4E8">price / trade / defer</text>
+<g stroke="#FFC247" stroke-width="3"><path d="M260 150 H330"/><path d="M560 150 H630"/><path d="M860 150 H930"/></g>
+</g>
+</svg>
